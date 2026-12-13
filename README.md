@@ -1,6 +1,10 @@
 # O Que Vive no Escuro
 
+![Status: Work in Progress](https://img.shields.io/badge/status-work%20in%20progress-orange)
+
 Jogo de terror em primeira pessoa desenvolvido em HTML, CSS e JavaScript com Three.js.
+
+> **Status: Work in Progress (WIP)** — o projeto ainda está em desenvolvimento e pode receber mudanças, correções e novos recursos.
 
 ## Sobre o jogo
 
