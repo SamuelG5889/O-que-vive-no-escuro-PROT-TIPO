@@ -8,7 +8,7 @@ Jogo de terror em primeira pessoa desenvolvido em HTML, CSS e JavaScript com Thr
 
 ## Sobre o jogo
 
-Você acorda sozinho em um prédio antigo. Algo está à espreita e reage aos sons e aos seus movimentos. Explore o ambiente, encontre pistas e tente sobreviver.
+Ela parou de responder há três semanas. O hotel ainda está de pé. Não deixe o porteiro acordar.
 
 ## Controles
 
