@@ -1,0 +1,34 @@
+# O Que Vive no Escuro
+
+Jogo de terror em primeira pessoa desenvolvido em HTML, CSS e JavaScript com Three.js.
+
+## Sobre o jogo
+
+Você acorda sozinho em um prédio antigo. Algo está à espreita e reage aos sons e aos seus movimentos. Explore o ambiente, encontre pistas e tente sobreviver.
+
+## Controles
+
+- **W, A, S, D:** movimentar
+- **Shift:** correr
+- **C:** agachar
+- **F:** ligar/desligar a lanterna
+- **E:** interagir
+- **Mouse:** olhar ao redor
+
+## Como jogar
+
+Abra o arquivo `index.html` em um navegador moderno. É necessária conexão com a internet para carregar a biblioteca Three.js pelo CDN.
+
+## Tecnologias
+
+- HTML5
+- CSS3
+- JavaScript
+- [Three.js](https://threejs.org/)
+
+## Observação
+
+Projeto experimental em desenvolvimento. Contém sustos intensos; recomenda-se jogar com fones de ouvido.
+
+---
+Criado por Samuel.
