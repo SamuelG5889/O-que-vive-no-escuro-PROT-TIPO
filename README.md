@@ -36,3 +36,11 @@ Projeto experimental em desenvolvimento. Contém sustos intensos; recomenda-se j
 
 ---
 Criado por Samuel.
+
+## Versão Godot (navegador)
+
+A versão nova do jogo, feita no Godot, fica na pasta `godot/` e abre em:
+https://samuelg5889.github.io/O-que-vive-no-escuro-PROT-TIPO/godot/
+
+Clique na tela para o mouse controlar a câmera. Precisa de teclado e mouse (não funciona no celular).
+Créditos: modelo do Dodge Charger por David Sirera.
