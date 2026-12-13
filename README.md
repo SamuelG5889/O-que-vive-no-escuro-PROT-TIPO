@@ -8,7 +8,7 @@ Jogo de terror em primeira pessoa desenvolvido em HTML, CSS e JavaScript com Thr
 
 ## Sobre o jogo
 
-Você acorda sozinho em um prédio antigo. Algo está à espreita e reage aos sons e aos seus movimentos. Explore o ambiente, encontre pistas e tente sobreviver.
+Ninguém sai do Grande Hotel da Serra. Os moradores sussurram atrás das portas. A goteira começou no dia em que *aquilo* chegou. Sua irmã subiu para o terceiro andar, e alguém acorrentou a porta depois. Você veio buscá-la. Ande devagar: aqui, tudo escuta.
 
 ## Controles
 
